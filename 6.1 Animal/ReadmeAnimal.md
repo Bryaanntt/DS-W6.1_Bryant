@@ -1,0 +1,2 @@
+Assignment Animal
+Pada Jawaban Nomor 1 itu dia outputnya "Meow" meskipun dia di parentclass (Animal) dia outputnya "Some animal sound" karena pada method sound yang animal memiliki output "Some animal sound" itu di override atau di timpa pada subclass(Cat) dia mengganti method sound menjadi "Meow" sehingga dia mengubah output menjadi sesuai dengan apa output dari subclassnya (Cat) kalau misalnya tidak di override atau di timpa nanti outputnya bakal ngikut ke parent classnya karena tidak ada yang di timpa atau di ubah dari output subclassnya (Cat). 
